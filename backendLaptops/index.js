@@ -81,6 +81,16 @@ app.get("/laptops", (req, res) => {
 
 });
 
+// Servicio PUT: Actualizar una laptop
+app.put("/laptops/:idParam", (req, res) => {
+
+    const id = req.params.idParam
+    console.log("ID recibido por URL:", id);
+
+    res.send(req.body);
+
+});
+
 app.get("/", (request, response) => {
     response.send("Servidor backendLaptops funcionando correctamente");
 });
