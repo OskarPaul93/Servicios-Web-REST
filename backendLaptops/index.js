@@ -91,6 +91,17 @@ app.put("/laptops/:idParam", (req, res) => {
 
 });
 
+// Servicio DELETE: Eliminar una laptop
+app.delete("/laptops/:id", (req, res) => {
+
+    const id =req.params.id
+    console.log("ID recibido para eliminar:", id);
+
+
+    res.send();
+
+});
+
 app.get("/", (request, response) => {
     response.send("Servidor backendLaptops funcionando correctamente");
 });
