@@ -36,6 +36,51 @@ app.get("/laptops/:id", (req, res) => {
 
 });
 
+// Servicio GET: Recuperar todas las laptops
+app.get("/laptops", (req, res) => {
+
+    const laptops = [
+        {
+            id: 1,
+            marca: "Lenovo",
+            procesador: "Intel core i5",
+            memoria: "16 GB",
+            disco: "1 TB"
+        },
+        {
+            id: 2,
+            marca: "HP",
+            procesador: "Intel core i7",
+            memoria: "8 GB",
+            disco: "512 GB SSD"
+        },
+        {
+            id: 3,
+            marca: "Dell",
+            procesador: "Intel core i9",
+            memoria: "32 GB",
+            disco: "1 TB SSD"
+        },
+        {
+            id: 4,
+            marca: "Asus",
+            procesador: "AMD Ryzen 5",
+            memoria: "16 GB",
+            disco: "512 GB SSD"
+        },
+        {
+            id: 5,
+            marca: "Acer",
+            procesador: "Intel core i3",
+            memoria: "8 GB",
+            disco: "256 GB SSD"
+        }
+    ];
+
+    res.send(laptops);
+
+});
+
 app.get("/", (request, response) => {
     response.send("Servidor backendLaptops funcionando correctamente");
 });
